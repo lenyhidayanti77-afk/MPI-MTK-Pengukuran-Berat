@@ -1,0 +1,15 @@
+MPI MISI SI PENIMBANG CILIK - VERSI OFFLINE
+
+CARA MEMBUKA:
+1. Ekstrak seluruh isi ZIP ke satu folder di komputer.
+2. Jangan memindahkan atau mengganti nama folder aset di dalamnya.
+3. Buka file index.html menggunakan Google Chrome.
+4. Pastikan koneksi internet boleh dimatikan setelah file selesai diekstrak.
+
+PENTING:
+- Jangan membuka index.html langsung dari dalam ZIP.
+- Jangan hanya menyalin index.html; folder 6b191f3a92c173c82c309a2c harus tetap berada di sampingnya.
+- Jika ingin memindahkan MPI, pindahkan seluruh folder hasil ekstraksi sekaligus.
+- Untuk pemakaian di komputer lain, ekstrak ZIP kembali di komputer tersebut.
+
+Catatan: File ini disusun dari ekspor HTML Lumi yang diberikan. Fitur yang bergantung pada layanan web eksternal (jika ada) tidak dijamin berjalan tanpa internet.
